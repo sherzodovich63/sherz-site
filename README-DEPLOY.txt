@@ -18,7 +18,7 @@ SHERZ SI company site (sherz.co) — static, no build step. Pages: index, about,
 3) WHERE THE TEXT LIVES
    Words:        assets/i18n-en.js, assets/i18n-uz.js, assets/i18n-ru.js  (same keys in all three)
    Look:         assets/style.css
-   Brand icon:   assets/sherz-mark.svg (white), assets/sherz-mark-black.svg, assets/favicon.svg + favicon-32.png, apple-touch-icon.png, icon-512.png, ../favicon.ico
+   Brand icon:   assets/sherz-icon.svg + sherz-icon-light.svg, favicon-16/32.png, apple-touch-icon.png, favicon.ico (copied from the sherz.si app)
    Share image:  assets/og-image.png (1200x630, used when the link is shared)
 
 4) STILL NEEDED BEFORE GOOGLE PLAY: a public privacy-policy page (Play requires one). Easy to add as a 4th page.
