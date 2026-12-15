@@ -1,25 +1,24 @@
-SHERZ company site — 3 static pages (index, about, contact), EN / UZ / RU. No build step.
+SHERZ SI company site (sherz.co) — static, no build step. Pages: index, about, contact. Languages: EN / UZ / RU.
 
-BEFORE YOU PUBLISH — edit assets/config.js
-  appUrl        https://sherz.si (already set)
-  contactEmail  hello@sherz.co is a PLACEHOLDER. Create it (free: Cloudflare Email Routing -> forward to your Gmail) or change it.
-  formEndpoint  optional. Paste a Formspree / Web3Forms URL to send messages without the visitor's email app. Empty = the form opens the visitor's email app.
+1) BEFORE YOU PUBLISH — edit assets/config.js
+   contactEmail  hello@sherz.co is a PLACEHOLDER. Create it (free: Cloudflare Email Routing -> forward to your Gmail) or change it.
+   founderName   shown in config only; the About page text is in assets/i18n-*.js
+   appUrl        https://sherz.si
+   formEndpoint  optional (Formspree / Web3Forms URL). Empty = the contact form opens the visitor's email app.
 
-HOSTING (pick one, all free)
-  Cloudflare Pages: Workers & Pages -> Create -> Pages -> Upload assets -> upload this folder -> Custom domains -> add sherz.co and www.sherz.co
-  GitHub Pages:     put these files in a new repo -> Settings -> Pages -> custom domain sherz.co
-  Render Static Site: new Static Site from a repo with these files, publish dir "." -> Custom domains
+2) PUSH TO sherzodovich63/sherz-site  (Windows cmd, in your sherz-site folder)
+   Copy EVERYTHING from this folder into the repo root, replacing the old files. Then delete the old icon:
+     del assets\sherz-icon.svg
+   Then:
+     git add -A
+     git commit -m "Rebuild site as SHERZ SI"
+     git push
+   Hard-reload sherz.co (Ctrl+Shift+R). Favicons are cached hard: if the old icon still shows, close the tab and reopen.
 
-DOMAIN ORDER (so nothing breaks)
-  1. Get the app working on sherz.si first (Render -> sherz-ai service -> Custom Domains -> add sherz.si; set up DNS).
-  2. Update the app for the new domain (see list below).
-  3. Only then remove sherz.co / www.sherz.co from the sherz-ai Render service and point them at the company site.
+3) WHERE THE TEXT LIVES
+   Words:        assets/i18n-en.js, assets/i18n-uz.js, assets/i18n-ru.js  (same keys in all three)
+   Look:         assets/style.css
+   Brand icon:   assets/sherz-mark.svg (gradient), assets/sherz-mark-white.svg, assets/favicon.svg + favicon-32.png, apple-touch-icon.png, icon-512.png, ../favicon.ico
+   Share image:  assets/og-image.png (1200x630, used when the link is shared)
 
-APP CHECKLIST FOR THE NEW DOMAIN sherz.si
-  - Google Cloud Console -> OAuth client: add https://sherz.si (JavaScript origin) and the redirect URI https://sherz.si/<your callback path>
-  - Render env: CORS_ORIGIN (include https://sherz.si), any APP_URL / public URL variables, SHERZ_API_URL for the mobile app -> https://sherz.si
-  - Capacitor / mobile config: server url -> https://sherz.si, then rebuild the app
-  - Browser storage is per domain: people who used sherz.co will have to sign in again on sherz.si (guest chats on the old domain do not move).
-    Optional: keep sherz.co redirecting to sherz.si for a while, but then the company site would need a different address (e.g. company.sherz.si or about.sherz.si).
-
-STILL NEEDED BEFORE GOOGLE PLAY: a privacy policy page at a public URL (Play requires one). Easy to add as a 4th page later.
+4) STILL NEEDED BEFORE GOOGLE PLAY: a public privacy-policy page (Play requires one). Easy to add as a 4th page.

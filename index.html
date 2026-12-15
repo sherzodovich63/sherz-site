@@ -3,56 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SHERZ — An AI that actually knows you</title>
-<meta name="description" content="SHERZ is a personal AI that remembers what matters, understands how you feel, speaks your language and helps you get things done.">
-<meta name="theme-color" content="#07070f">
-<meta property="og:title" content="SHERZ — An AI that actually knows you"><meta property="og:description" content="SHERZ is a personal AI that remembers what matters, understands how you feel, speaks your language and helps you get things done."><meta property="og:type" content="website"><meta property="og:url" content="https://sherz.co/">
-<link rel="icon" href="assets/sherz-icon.svg" type="image/svg+xml">
+<title>SHERZ SI — Super Intelligence built around you</title>
+<meta name="description" content="SHERZ SI is a global super intelligence that remembers you, understands any language, sees, hears, searches the live web and acts for you — always with your approval.">
+<meta name="theme-color" content="#05050b">
+<meta property="og:title" content="SHERZ SI — Super Intelligence built around you"><meta property="og:description" content="SHERZ SI is a global super intelligence that remembers you, understands any language, sees, hears, searches the live web and acts for you — always with your approval."><meta property="og:type" content="website"><meta property="og:url" content="https://sherz.co/"><meta property="og:image" content="https://sherz.co/assets/og-image.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/config.js"></script>
+<script src="assets/i18n-en.js"></script><script src="assets/i18n-uz.js"></script><script src="assets/i18n-ru.js"></script>
 <script src="assets/site.js" defer></script>
 </head>
 <body>
 <header class="site"><div class="wrap bar">
-  <a class="brand" href="index.html" aria-label="SHERZ"><span class="logo-mark" aria-hidden="true"></span>SHERZ</a>
+  <a class="brand" href="index.html" aria-label="SHERZ SI"><img src="assets/sherz-mark.svg" alt="" width="30" height="32">SHERZ<small>SI</small></a>
   <button class="menu-btn" type="button" aria-label="Menu" data-i18n-attr="aria-label:nav.menu" aria-expanded="false">☰</button>
   <nav class="main" aria-label="Main">
-    <a class="link" href="index.html" aria-current="page" data-i18n="nav.home">Home</a>
-    <a class="link" href="about.html" data-i18n="nav.about">About</a>
-    <a class="link" href="contact.html" data-i18n="nav.contact">Contact</a>
+    <a class="link" href="index.html" aria-current="page" data-i18n="nav.home"></a>
+    <a class="link opt" href="index.html#capabilities" data-i18n="nav.cap"></a>
+    <a class="link opt" href="index.html#roadmap" data-i18n="nav.road"></a>
+    <a class="link" href="about.html" data-i18n="nav.about"></a>
+    <a class="link" href="contact.html" data-i18n="nav.contact"></a>
     <div class="lang" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">EN</button><button type="button" data-l="uz" aria-pressed="false">UZ</button><button type="button" data-l="ru" aria-pressed="false">RU</button></div>
     <a class="btn btn-primary btn-sm" data-app href="https://sherz.si" data-i18n="nav.open">Open SHERZ</a>
   </nav>
 </div></header>
 <main>
 <section class="hero"><div class="wrap">
-  <div class="orb" aria-hidden="true"><span class="logo-mark"></span></div>
-  <span class="eyebrow" data-i18n="hero.eyebrow">Private beta</span>
-  <h1><span data-i18n="hero.title1">An AI that</span> <span class="grad" data-i18n="hero.title2">actually knows you</span></h1>
-  <p class="lead" data-i18n="hero.sub"></p>
-  <div class="cta"><a class="btn btn-primary" data-app href="https://sherz.si" data-i18n="hero.cta1">Open SHERZ</a><a class="btn btn-ghost" href="contact.html" data-i18n="hero.cta2">Join the beta</a></div>
+  <div>
+    <span class="eyebrow"><span class="dot"></span><span data-i18n="hero.eyebrow"></span> <b>· <span data-i18n="hero.eyebrow2"></span></b> <b>· <span data-i18n="hero.beta"></span></b></span>
+    <h1><span data-i18n="hero.t1"></span> <span class="grad" data-i18n="hero.t2"></span></h1>
+    <p class="lead" data-i18n="hero.sub"></p>
+    <div class="cta"><a class="btn btn-primary" data-app href="https://sherz.si" data-i18n="hero.cta1"></a><a class="btn btn-ghost" href="#roadmap" data-i18n="hero.cta2"></a></div>
+  </div>
+  <div class="core" aria-hidden="true"><i class="ring"></i><i class="ring r2"></i><i class="ring r3"></i><i class="glow"></i><img class="mark" src="assets/sherz-mark.svg" alt="">
+    <span class="chip c1"><i></i><span data-i18n="chip.1"></span></span><span class="chip c2"><i></i><span data-i18n="chip.2"></span></span><span class="chip c3"><i></i><span data-i18n="chip.4"></span></span><span class="chip c4"><i></i><span data-i18n="chip.3"></span></span><span class="chip c5"><i></i><span data-i18n="chip.5"></span></span>
+  </div>
 </div></section>
-<section><div class="wrap">
-  <div class="center"><h2 data-i18n="feat.title"></h2><p class="sub" data-i18n="feat.sub"></p></div>
-  <div class="grid"><div class="card"><div class="ico" aria-hidden="true">🧠</div><h3 data-i18n="f1.t"></h3><p data-i18n="f1.p"></p></div><div class="card"><div class="ico" aria-hidden="true">💬</div><h3 data-i18n="f2.t"></h3><p data-i18n="f2.p"></p></div><div class="card"><div class="ico" aria-hidden="true">🌍</div><h3 data-i18n="f3.t"></h3><p data-i18n="f3.p"></p></div><div class="card"><div class="ico" aria-hidden="true">🖼️</div><h3 data-i18n="f4.t"></h3><p data-i18n="f4.p"></p></div><div class="card"><div class="ico" aria-hidden="true">🗂️</div><h3 data-i18n="f5.t"></h3><p data-i18n="f5.p"></p></div><div class="card"><div class="ico" aria-hidden="true">✅</div><h3 data-i18n="f6.t"></h3><p data-i18n="f6.p"></p></div></div>
-</div></section>
-<section><div class="wrap">
-  <div class="center"><h2 data-i18n="how.title"></h2><p class="sub" data-i18n="how.sub"></p></div>
-  <div class="grid steps"><div class="card"><h3 data-i18n="s1.t"></h3><p data-i18n="s1.p"></p></div><div class="card"><h3 data-i18n="s2.t"></h3><p data-i18n="s2.p"></p></div><div class="card"><h3 data-i18n="s3.t"></h3><p data-i18n="s3.p"></p></div></div>
+<section class="stats"><div class="wrap"><div class="row reveal">
+  <div class="stat"><b data-i18n="st.1b"></b><span data-i18n="st.1s"></span></div><div class="stat"><b data-i18n="st.2b"></b><span data-i18n="st.2s"></span></div><div class="stat"><b data-i18n="st.3b"></b><span data-i18n="st.3s"></span></div><div class="stat"><b data-i18n="st.4b"></b><span data-i18n="st.4s"></span></div>
+</div></div></section>
+<section id="capabilities"><div class="wrap">
+  <div class="center"><h2 data-i18n="cap.title"></h2><p class="sub" data-i18n="cap.sub"></p></div>
+  <div class="bento"><article class="card s4 big reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div><h3 data-i18n="k1.t"></h3><p data-i18n="k1.p"></p></article><article class="card s2 reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 22l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div><h3 data-i18n="k2.t"></h3><p data-i18n="k2.p"></p></article><article class="card s2 reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg></div><h3 data-i18n="k3.t"></h3><p data-i18n="k3.p"></p></article><article class="card s4 big reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div><h3 data-i18n="k4.t"></h3><p data-i18n="k4.p"></p></article><article class="card s2 reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div><h3 data-i18n="k5.t"></h3><p data-i18n="k5.p"></p></article><article class="card s2 reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></div><h3 data-i18n="k6.t"></h3><p data-i18n="k6.p"></p></article><article class="card s2 reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="m9 12 2 2 4-4"/></svg></div><h3 data-i18n="k7.t"></h3><p data-i18n="k7.p"></p></article><article class="card s3 reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg></div><h3 data-i18n="k8.t"></h3><p data-i18n="k8.p"></p></article><article class="card s3 reveal"><div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3 data-i18n="k9.t"></h3><p data-i18n="k9.p"></p></article></div>
 </div></section>
 <section><div class="wrap two">
-  <div><h2 data-i18n="trust.title"></h2><p class="sub" data-i18n="trust.sub"></p></div>
-  <ul class="list card"><li><span class="tick" aria-hidden="true">✓</span><div><b data-i18n="t1.b"></b><span data-i18n="t1.s"></span></div></li><li><span class="tick" aria-hidden="true">✓</span><div><b data-i18n="t2.b"></b><span data-i18n="t2.s"></span></div></li><li><span class="tick" aria-hidden="true">✓</span><div><b data-i18n="t3.b"></b><span data-i18n="t3.s"></span></div></li></ul>
+  <div class="reveal"><h2 data-i18n="trust.title"></h2><p class="sub" data-i18n="trust.sub"></p></div>
+  <ul class="list card reveal"><li><span class="tick" aria-hidden="true">✓</span><div><b data-i18n="t1.b"></b><span class="d" data-i18n="t1.s"></span></div></li><li><span class="tick" aria-hidden="true">✓</span><div><b data-i18n="t2.b"></b><span class="d" data-i18n="t2.s"></span></div></li><li><span class="tick" aria-hidden="true">✓</span><div><b data-i18n="t3.b"></b><span class="d" data-i18n="t3.s"></span></div></li><li><span class="tick" aria-hidden="true">✓</span><div><b data-i18n="t4.b"></b><span class="d" data-i18n="t4.s"></span></div></li></ul>
 </div></section>
-<section><div class="wrap"><div class="band">
+<section id="roadmap"><div class="wrap">
+  <div class="center"><h2 data-i18n="road.title"></h2><p class="sub" data-i18n="road.sub"></p></div>
+  <div class="road"><div class="col now reveal"><span class="tag" data-i18n="road.now"></span><ul><li data-i18n="r.n1"></li><li data-i18n="r.n2"></li><li data-i18n="r.n3"></li><li data-i18n="r.n4"></li><li data-i18n="r.n5"></li></ul></div><div class="col next reveal"><span class="tag" data-i18n="road.next"></span><ul><li data-i18n="r.x1"></li><li data-i18n="r.x2"></li><li data-i18n="r.x3"></li><li data-i18n="r.x4"></li></ul></div><div class="col later reveal"><span class="tag" data-i18n="road.later"></span><ul><li data-i18n="r.l1"></li><li data-i18n="r.l2"></li><li data-i18n="r.l3"></li><li data-i18n="r.l4"></li></ul></div></div>
+  <p class="note" data-i18n="road.note"></p>
+</div></section>
+<section><div class="wrap"><div class="quote reveal"><blockquote data-i18n="vis.q"></blockquote><cite data-i18n="vis.by"></cite></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="band reveal">
   <h2 data-i18n="cta.title"></h2><p data-i18n="cta.p"></p>
-  <div class="cta"><a class="btn btn-primary" data-app href="https://sherz.si" data-i18n="hero.cta1">Open SHERZ</a><a class="btn btn-ghost" href="contact.html" data-i18n="hero.cta2">Join the beta</a></div>
+  <div class="cta"><a class="btn btn-primary" data-app href="https://sherz.si" data-i18n="hero.cta1"></a><a class="btn btn-ghost" href="contact.html" data-i18n="nav.contact"></a></div>
 </div></div></section>
 </main>
 <footer class="site"><div class="wrap foot">
-  <span><span data-i18n="foot.rights">© 2026 SHERZ. All rights reserved.</span> <span data-i18n="foot.built">Built in Tashkent, Uzbekistan.</span></span>
-  <span><a href="about.html" data-i18n="nav.about">About</a> · <a href="contact.html" data-i18n="nav.contact">Contact</a> · <a data-app href="https://sherz.si" data-i18n="nav.open">Open SHERZ</a></span>
+  <span class="brand"><img src="assets/sherz-mark.svg" alt="" width="22" height="24">SHERZ SI</span>
+  <span><span data-i18n="foot.rights"></span> · <span data-i18n="foot.built"></span></span>
+  <span><a href="about.html" data-i18n="nav.about"></a> · <a href="contact.html" data-i18n="nav.contact"></a> · <a data-app href="https://sherz.si" data-i18n="nav.open"></a></span>
 </div></footer>
 </body></html>
