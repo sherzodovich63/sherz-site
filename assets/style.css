@@ -81,6 +81,19 @@ nav.main .link[aria-current]{color:#fff;background:rgba(255,255,255,.10)}
 .pillars .num{flex:none;font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--a2);padding-top:3px;min-width:26px}
 .pillars b{display:block;font-size:17px;line-height:1.35}.pillars li span:not(.num){display:block;color:var(--muted);font-size:15px;margin-top:4px}
 @media(max-width:1000px){.vis-side{position:static}.pillars{margin-top:24px}}
+/* SHERZ SI section */
+.si-head{text-align:center}.si-head h2{max-width:20ch;margin:0 auto}
+.si-intro{max-width:760px;margin:30px auto 0;display:grid;gap:16px;text-align:left}
+.si-intro p{color:var(--muted);font-size:clamp(16px,1.4vw,17.5px);line-height:1.7}.si-intro .lead1{color:#fff;font-size:clamp(18px,1.7vw,21px);font-weight:600;line-height:1.55}
+.h-sec.c{text-align:center;margin:72px auto 28px;max-width:30ch}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.pcard{padding:32px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--card2),var(--card));min-width:0}
+.pcard h3{font-size:19px;margin:0 0 10px}.pcard p{color:var(--muted);font-size:15.5px;line-height:1.65}
+.bigidea{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;margin-top:28px;padding:40px;border-radius:24px;border:1px solid rgba(124,127,245,.45);background:radial-gradient(520px 240px at 0 0,rgba(99,102,241,.18),transparent 70%),var(--card)}
+.bigidea h3{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em}.bigidea p{color:var(--soft);font-size:17px;line-height:1.7}.bigidea p+p{margin-top:14px}.bigidea .em{color:#fff;font-weight:700;font-size:18px}
+.how{margin-top:72px}
+@media(max-width:1000px){.pgrid{grid-template-columns:1fr}.bigidea{grid-template-columns:1fr;gap:18px;padding:30px}}
+@media(max-width:600px){.pcard{padding:26px}.h-sec.c{margin-top:56px}}
 /* company facts */
 .facts{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .facts li{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
