@@ -61,7 +61,7 @@ nav.main .link[aria-current]{color:#fff;background:rgba(255,255,255,.10)}
 .snap{padding:24px 0 8px}
 .snap .row{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden}
 .stat{padding:24px 26px;border-right:1px solid var(--line);min-width:0}.stat:last-child{border-right:0}
-.stat .ico{width:40px;height:40px;margin-bottom:16px}.stat b{display:block;font-size:18px;font-weight:800;letter-spacing:-.01em}.stat span{display:block;color:var(--muted);font-size:14.5px;margin-top:6px}
+.stat .ico{display:grid;place-items:center;width:40px;height:40px;margin-bottom:16px}.stat .ico svg{display:block}.stat b{display:block;font-size:18px;font-weight:800;letter-spacing:-.01em}.stat span:not(.ico){display:block;color:var(--muted);font-size:14.5px;margin-top:6px}
 
 /* layout helpers */
 .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
@@ -75,6 +75,12 @@ nav.main .link[aria-current]{color:#fff;background:rgba(255,255,255,.10)}
 
 /* vision text */
 .vis-text p{color:var(--soft);font-size:clamp(17px,1.5vw,19px);margin:0 0 22px;line-height:1.7}.vis-text p:last-child{margin-bottom:0}.vis-text .key{padding:22px 26px;border:1px solid rgba(124,127,245,.45);border-radius:18px;background:rgba(99,102,241,.10);color:#fff;font-weight:600;margin-top:30px}
+.vision{align-items:start}.vis-side{position:sticky;top:calc(var(--hdr) + 32px)}
+.pillars{list-style:none;margin:36px 0 0;padding:0;display:grid;gap:0;border-top:1px solid var(--line)}
+.pillars li{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.pillars .num{flex:none;font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--a2);padding-top:3px;min-width:26px}
+.pillars b{display:block;font-size:17px;line-height:1.35}.pillars li span:not(.num){display:block;color:var(--muted);font-size:15px;margin-top:4px}
+@media(max-width:1000px){.vis-side{position:static}.pillars{margin-top:24px}}
 /* company facts */
 .facts{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .facts li{padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
